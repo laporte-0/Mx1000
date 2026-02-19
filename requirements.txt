@@ -1,0 +1,37 @@
+# === Mx1000 - AI Crypto Trading Analyzer ===
+
+# --- Core ---
+python-dotenv
+pydantic
+pydantic-settings
+
+# --- Data Fetching ---
+requests
+websockets
+aiohttp
+ccxt              # Unified crypto exchange API (Binance, Coinbase, etc.)
+
+# --- Data Processing ---
+pandas
+numpy
+
+# --- Technical Analysis ---
+ta                # Technical analysis library
+
+# --- AI / Machine Learning ---
+scikit-learn
+xgboost
+joblib
+
+# --- API Backend ---
+fastapi
+uvicorn[standard]
+
+# --- Dashboard ---
+streamlit
+plotly
+
+# --- Utilities ---
+loguru
+rich
+schedule
