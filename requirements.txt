@@ -1,4 +1,4 @@
-# === Mx1000 - AI Crypto Trading Analyzer ===
+# === Mx1000 v2 - AI Crypto Trading Analyzer ===
 
 # --- Core ---
 python-dotenv
@@ -21,6 +21,7 @@ ta                # Technical analysis library
 # --- AI / Machine Learning ---
 scikit-learn
 xgboost
+lightgbm          # Fast gradient boosting (ensemble model)
 joblib
 
 # --- API Backend ---
